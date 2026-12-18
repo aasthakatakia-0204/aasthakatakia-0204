@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=aasthakatakia-0204&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=aasthakatakia-0204&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, JavaScript, Python, CSS, HTML" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=aasthakatakia-0204&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML , CSS , JavaScript, Tailwind CSS " />
 </picture>
 
 <picture>
